@@ -1,99 +1,98 @@
-<p align="center"><img src="src/FluentSakhrDictionary/app-icon-256.png" width="192" height="192" alt="Sakhr Dictionary Revive icon"></p>
+<p align="center"><img src="src/FluentSakhrDictionary/app-icon-256.png" width="192" height="192" alt="أيقونة قاموس صخر"></p>
 
-# Sakhr Dictionary Revive
+# قاموس صخر — Sakhr Dictionary Revive
 
-The classic Sakhr Dictionary reborn as a modern Windows app.
+القاموس الكلاسيكي بيرجع من جديد كتطبيق ويندوز حديث.
 
-## The story
+## الحكاية
 
-In 1996, Sakhr released the Sakhr Dictionary for Windows, the successor of
-an even older 1987 edition for MSX Al-Alamiah machines. Whole generations
-across the Arab world grew up with it; for many of us it was the first
-electronic dictionary we ever knew.
+في 1996 أصدرت صخر قاموس صخر لويندوز، اللي جه بعد نسخة أقدم
+من 1987 لأجهزة MSX العالمية. أجيال كاملة
+في العالم العربي كبرت عليه؛ ولكتير مننا كان أول
+قاموس إلكتروني نعرفه.
 
-Today the dictionary comes back to life as a modern Windows app. It carries
-the complete original data, extracted from the user's own copy of the 1996
-program, and presents it in a native WinUI 3 (Fluent) interface, with new
-capabilities the original program never had.
+النهاردة القاموس بيرجع للحياة كتطبيق ويندوز حديث. بيحمل
+بيانات الأصل كاملة، مستخرجة من نسخة المستخدم الخاصة من برنامج 1996،
+وبيعرضها في واجهة WinUI 3 (Fluent) أصلية، بإمكانيات
+ما كانتش في البرنامج الأصلي.
 
-## Features
+## المميزات
 
-- **Instant search in both directions**: English -> Arabic and
-  Arabic -> English, from the very first letter, fully offline.
-- **The complete original data**: 59,427 English lemmas and 125,896 Arabic
-  meanings from the 1996 Sakhr dictionary, with Arabic diacritics rendered
-  correctly (something the original program itself could not do).
-- **Inflection redirect in both languages**: type an inflected form such as
-  ABANDONS, or a conjugated Arabic verb or plural, and the app takes you
-  straight to the base entry with a note naming the form
-  (ABANDONS <- ABANDON).
-- **Wiktionary Arabic data**: 36,627 Arabic entries from English
-  Wiktionary. Their meanings appear separately from the original Sakhr translation
-  in clearly labeled sections - the two sources never mix.
-- **Native modern interface**: Fluent design with a Mica backdrop, light
-  and dark themes, and full right-to-left Arabic support.
-- **Your accent color**: the default is teal (#00A6A6); pick any color you
-  like in Settings.
-- **Manual updates**: the app never checks for updates on its own - one
-  button in About checks when you ask it to.
+- **بحث فوري في الاتجاهين**: إنجليزي ← عربي و
+  عربي ← إنجليزي، من أول حرف، وبدون إنترنت.
+- **بيانات الأصل كاملة**: 59,427 كلمة إنجليزية و125,896
+  معنى عربي من قاموس صخر 1996، والتشكيل بيتعرض صح
+  (حاجة البرنامج الأصلي نفسه ما كانش بيعملها).
+- **إحالة المشتقّات في اللغتين**: اكتب صيغة مشتقة زي
+  ABANDONS، أو فعل عربي مصرّف أو جمع، والتطبيق يوديك
+  على المادة الأصلية مباشرة مع ملاحظة بتسمّي الصيغة
+  (ABANDONS ← ABANDON).
+- **بيانات Wiktionary العربية**: 36,627 مادة عربية من
+  Wiktionary الإنجليزي. معانيها بتظهر منفصلة عن ترجمة صخر الأصلية
+  في أقسام معلّمة بوضوح — المصدرين عمرهم ما بيختلطوا.
+- **واجهة حديثة أصلية**: تصميم Fluent بخلفية Mica، ووضع
+  فاتح وغامق، ودعم كامل للعربي من اليمين لليسار.
+- **لونك المفضّل**: الافتراضي تركوازي (#00A6A6)؛ اختار أي لون
+  تحبه من الإعدادات.
+- **تحديثات يدوية**: التطبيق عمره ما بيفحص التحديثات لوحده —
+  زرار واحد في «حول» بيفحص لما تطلبه.
 
-## Screenshots
+## الشاشات
 
-| Light | Dark |
+| فاتح | غامق |
 | --- | --- |
-| ![Light theme, Apple lookup](docs/screenshots/owner-light-apple.jpg) | ![Dark theme, home](docs/screenshots/owner-dark-home.jpg) |
+| ![الوضع الفاتح، بحث Apple](docs/screenshots/owner-light-apple.jpg) | ![الوضع الغامق، الشاشة الرئيسية](docs/screenshots/owner-dark-home.jpg) |
 
-| Arabic search | Settings |
+| بحث عربي | الإعدادات |
 | --- | --- |
-| ![Arabic search](docs/screenshots/app-arabic.png) | ![Settings](docs/screenshots/app-settings.png) |
+| ![بحث عربي](docs/screenshots/app-arabic.png) | ![الإعدادات](docs/screenshots/app-settings.png) |
 
-## Download
+## التحميل
 
-Three Windows x64 packages: portable ZIP, installer, and full offline ZIP containing the installer plus optional Microsoft runtime installers. Runtime files are bundled with the app, so no separate runtime installation is needed. The installer requires administrator rights and installs into Program Files, replacing any earlier installation. Choose the package from the release page below.
+ثلاث حزم لويندوز x64: ZIP محمول، ومثبّت، وحزمة كاملة بدون إنترنت فيها المثبّت مع مثبّتات ميكروسوفت الأصلية الاختيارية للـruntime. ملفات التشغيل مضمومة مع التطبيق، فمش محتاج تثبّت runtime لوحده. المثبّت بيطلب صلاحية مسؤول وبيثبّت في Program Files، وبيستبدل أي تثبيت أقدم. اختار الحزمة من صفحة الإصدارات:
 
-[Open the releases page](https://github.com/Star-Dust-0/Sakhr-Dictionary-Revive/releases)
+[افتح صفحة الإصدارات](https://github.com/Star-Dust-0/Sakhr-Dictionary-Revive/releases)
 
-## The original
+## الأصل
 
-The box of the original **Sakhr Dictionary, MSX Al-Alamiah edition (1987)** -
-the ancestor of the 1996 Windows version this project revives, and the
-dictionary whole generations grew up with. Photos from the developer's own
-copy.
+علبة **قاموس صخر، نسخة MSX العالمية (1987)** —
+سلف نسخة ويندوز 1996 اللي المشروع ده بيحييها، والقاموس
+اللي أجيال كاملة كبرت عليه. الصور من نسخة المطوّر الخاصة.
 
-| Front | Back |
+| الوش | الضهر |
 | --- | --- |
-| <img src="docs/box-front.jpg" width="300" alt="Front of original 1987 MSX Al-Alamiah Sakhr box"> | <img src="docs/box-back.jpg" width="300" alt="Back of original 1987 MSX Al-Alamiah Sakhr box"> |
+| <img src="docs/box-front.jpg" width="300" alt="وش علبة صخر الأصلية MSX العالمية 1987"> | <img src="docs/box-back.jpg" width="300" alt="ضهر علبة صخر الأصلية MSX العالمية 1987"> |
 
-## The data
+## البيانات
 
-`data/dictionary.jsonl` holds the full extracted dataset: 59,427 records
-aligned 1:1 with the original program's English word list, with the Arabic
-meanings captured from the 1996 program itself. 45,693 lemmas resolve to
-meanings; the rest are rare inflections and proper nouns absent from the
-original program's own search index.
+`data/dictionary.jsonl` فيه مجموعة البيانات المستخرجة كاملة: 59,427 سجل
+مطابقة 1:1 لقائمة كلمات البرنامج الأصلي الإنجليزي، والمعاني العربية
+مأخوذة من برنامج 1996 نفسه. 45,693 مادة بتوصل لمعاني؛
+والباقي صيغ مشتقة نادرة وأسماء أعلام مش موجودة في
+فهرس بحث البرنامج الأصلي.
 
-- **English -> Arabic:** the original 1996 Sakhr dictionary data,
-  extracted from the user's own copy.
-- **Arabic -> English and the inflection tables:** Arabic entries and
-  form-of relations from English Wiktionary, machine-extracted by
-  wiktextract and published at
-  [kaikki.org](https://kaikki.org/dictionary/Arabic/), licensed
-  [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (see
+- **إنجليزي ← عربي:** بيانات قاموس صخر 1996 الأصلية،
+  مستخرجة من نسخة المستخدم الخاصة.
+- **عربي ← إنجليزي وجداول المشتقّات:** مواد عربية وعلاقات
+  صيغ من Wiktionary الإنجليزي، مستخرجة آليًا بـ
+  wiktextract ومنشورة على
+  [kaikki.org](https://kaikki.org/dictionary/Arabic/)، برخصة
+  [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (شوف
   `data/LICENSE-wiktionary-ar.txt`).
 
-The application source code is MIT licensed; the Wiktionary-derived data
-ships under CC BY-SA 4.0 with attribution.
+كود التطبيق برخصة MIT؛ بيانات Wiktionary المشتقة
+بتتشحن تحت CC BY-SA 4.0 مع الإسناد.
 
-## Credits
+## الحقوق
 
-Developer: Mohamed Elnaggar
+المطوّر: محمد النجار
 
 **[brought to you by Instinct](https://instinct.com)**
 
-## License
+## الترخيص
 
 MIT
 
-## Repository
+## المستودع
 
 [github.com/Star-Dust-0/Sakhr-Dictionary-Revive](https://github.com/Star-Dust-0/Sakhr-Dictionary-Revive)
