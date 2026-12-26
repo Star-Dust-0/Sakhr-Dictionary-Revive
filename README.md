@@ -51,9 +51,7 @@ capabilities the original program never had.
 
 Three Windows x64 packages: portable ZIP, installer, and full offline ZIP containing the installer plus optional Microsoft runtime installers. Runtime files are bundled with the app, so no separate runtime installation is needed. The installer requires administrator rights and installs into Program Files, replacing any earlier installation. Choose the package from the release page below.
 
-```text
-https://github.com/Star-Dust-0/Sakhr-Dictionary-Revive/releases
-```
+[Open the releases page](https://github.com/Star-Dust-0/Sakhr-Dictionary-Revive/releases)
 
 ## The original
 
@@ -85,14 +83,6 @@ original program's own search index.
 
 The application source code is MIT licensed; the Wiktionary-derived data
 ships under CC BY-SA 4.0 with attribution.
-
-## Build from source
-
-```
-dotnet publish src/FluentSakhrDictionary/FluentSakhrDictionary.csproj -c Release -r win-x64
-```
-
-Requires Windows and the .NET 8 SDK. NuGet restores Windows App SDK 1.6.
 
 ## Credits
 
